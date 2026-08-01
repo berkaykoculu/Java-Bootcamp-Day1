@@ -45,7 +45,7 @@ public class Main {
         System.out.println("------------------------------------------");
 
         if (gectiMi) {
-            System.out.println("DERS DURUMU: TEBRIKLER, DERSİ GECETINIZ! 🎉");
+            System.out.println("DERS DURUMUTEBRIKLER, DERSİ GECETINIZ! 🎉");
         } else {
             System.out.println("DERS DURUMU: MAALESEF KALDINIZ (KALMA SEBEBI: Not yetersiz veya Final < 50) ");
         }
