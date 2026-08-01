@@ -50,5 +50,7 @@ public class Main {
             System.out.println("DERS DURUMU: MAALESEF KALDINIZ (KALMA SEBEBI: Not yetersiz veya Final < 50) ");
         }
         System.out.println("==========================================");
+
+        //bu dal branch kontrolü için eklendi
     }
 }
