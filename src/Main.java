@@ -52,5 +52,7 @@ public class Main {
         System.out.println("==========================================");
 
         //bu dal branch kontrolü için eklendi
+        //bu satır git stash için
+        //denemee
     }
 }
